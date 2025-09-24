@@ -4,7 +4,7 @@
 # There's an image build script: https://github.com/debiki/talkyard/blob/master/Makefile,
 # the `prod-images` and `tag-and-push-latest-images` targets.
 
-version: '3.7'
+# version: '3.7'
 
 networks:
   # This netw name get prefixed with COMPOSE_PROJECT_NAME  = 'talkyard_' by Docker, from .env.
